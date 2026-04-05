@@ -18,7 +18,10 @@ export function BranchPerformance() {
       
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
         {branches.map((branch, i) => (
-          <div key={i} className="bg-white p-5 rounded-xl border border-slate-100 shadow-sm flex flex-col">
+          <div 
+            key={i} 
+            className="bg-white p-5 rounded-xl border border-slate-100 shadow-sm flex flex-col transition-all duration-300 hover:shadow-lg hover:-translate-y-1 hover:border-[#5ab2b2]/20 cursor-pointer"
+          >
             <div className="flex items-center space-x-4 mb-6 relative">
               <div className={`w-10 h-10 rounded-full flex items-center justify-center ${branch.iconBg}`}>
                 <MapPin size={20} className={branch.iconColor} />

@@ -1,31 +1,7 @@
+import { UPCOMING_APPOINTMENTS } from '@/data/dashboard';
 
 export function UpcomingAppointments() {
-  const appointments = [
-    {
-      time: '14:30',
-      period: 'PM',
-      name: 'Aravind Iyer',
-      therapist: 'Dr. Sarah Jain',
-      status: 'CONFIRMED',
-      statusColor: 'bg-teal-100 text-teal-700',
-    },
-    {
-      time: '15:15',
-      period: 'PM',
-      name: 'Linda Peters',
-      therapist: 'Dr. John Doe',
-      status: 'PENDING',
-      statusColor: 'bg-slate-100 text-slate-700',
-    },
-    {
-      time: '16:00',
-      period: 'PM',
-      name: 'Vikram Seth',
-      therapist: 'Dr. Sarah Jain',
-      status: 'CONFIRMED',
-      statusColor: 'bg-teal-100 text-teal-700',
-    },
-  ];
+  const appointments = UPCOMING_APPOINTMENTS;
 
   return (
     <div className="bg-white rounded-xl border border-slate-100 shadow-sm flex-1">
@@ -36,7 +12,7 @@ export function UpcomingAppointments() {
 
       <div className="divide-y divide-slate-50">
         {appointments.map((appt, i) => (
-          <div key={i} className="p-5 flex justify-between items-center hover:bg-slate-50 transition-colors">
+          <div key={i} className="p-5 flex justify-between items-center hover:bg-slate-50 transition-colors cursor-pointer group">
             <div className="flex items-start space-x-6">
               <div className="text-center w-12 pt-1 border-r border-slate-200 pr-4">
                 <span className="block font-bold text-[#3b82f6] text-lg leading-tight">{appt.time}</span>

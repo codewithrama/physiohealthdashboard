@@ -1,34 +1,7 @@
+import { RECENT_PATIENTS } from '@/data/dashboard';
 
 export function RecentPatients() {
-  const patients = [
-    {
-      initials: 'MS',
-      name: 'Meera Sharma',
-      pid: 'PHY-10492',
-      lastVisit: '24 Oct, 2023',
-      status: 'ACTIVE',
-      statusColor: 'bg-green-100 text-green-700',
-      initialsBg: 'bg-yellow-100 text-yellow-600',
-    },
-    {
-      initials: 'RK',
-      name: 'Rajesh Kumar',
-      pid: 'CHI-09821',
-      lastVisit: '22 Oct, 2023',
-      status: 'INACTIVE',
-      statusColor: 'bg-red-100 text-red-700',
-      initialsBg: 'bg-green-100 text-green-600',
-    },
-    {
-      initials: 'AS',
-      name: 'Anita Singh',
-      pid: 'PHY-11204',
-      lastVisit: '20 Oct, 2023',
-      status: 'ACTIVE',
-      statusColor: 'bg-green-100 text-green-700',
-      initialsBg: 'bg-blue-100 text-blue-600',
-    },
-  ];
+  const patients = RECENT_PATIENTS;
 
   return (
     <div className="bg-white rounded-xl border border-slate-100 shadow-sm flex-1">
@@ -49,7 +22,7 @@ export function RecentPatients() {
           </thead>
           <tbody className="divide-y divide-slate-50 text-sm">
             {patients.map((patient, i) => (
-              <tr key={i} className="hover:bg-slate-50">
+              <tr key={i} className="hover:bg-slate-50 cursor-pointer">
                 <td className="px-6 py-4 flex items-center space-x-4">
                   <div className={`w-8 h-8 rounded-full flex items-center justify-center font-bold text-xs ${patient.initialsBg}`}>
                     {patient.initials}

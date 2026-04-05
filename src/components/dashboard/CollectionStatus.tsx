@@ -1,7 +1,7 @@
 
 export function CollectionStatus() {
   return (
-    <div className="bg-[#5ab2b2] p-6 rounded-xl text-white col-span-1 shadow-md shadow-teal-500/20 relative overflow-hidden">
+    <div className="bg-[#5ab2b2] p-6 rounded-xl text-white col-span-1 shadow-md shadow-teal-500/10 relative overflow-hidden transition-all duration-300 hover:shadow-xl hover:shadow-teal-500/30 hover:-translate-y-1 cursor-pointer group">
       {/* Decorative gradient overlay matching the image feel slightly */}
       <div className="absolute top-0 right-0 w-32 h-32 bg-teal-400 rounded-full blur-3xl opacity-50 -mr-10 -mt-10"></div>
       

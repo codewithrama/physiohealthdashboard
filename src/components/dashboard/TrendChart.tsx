@@ -12,7 +12,7 @@ const data = [
 
 export function TrendChart() {
   return (
-    <div className="bg-white p-6 rounded-xl border border-slate-100 shadow-sm col-span-2">
+    <div className="bg-white p-6 rounded-xl border border-slate-100 shadow-sm col-span-2 transition-all duration-300 hover:shadow-lg hover:-translate-y-1 hover:border-[#5ab2b2]/20 cursor-pointer group">
       <div className="flex justify-between items-start mb-6">
         <div>
           <h2 className="text-lg font-bold text-slate-800">Visits & Revenue Trend</h2>
