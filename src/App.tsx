@@ -72,10 +72,10 @@ export default function App() {
             </PrivateRoute>
           }
         >
-        <Route path="/" element =  />
+          <Route path="/" />
 
-          </Route>
-      <Route
+        </Route>
+        <Route
           path="/branches"
           element={
             <PrivateRoute>
